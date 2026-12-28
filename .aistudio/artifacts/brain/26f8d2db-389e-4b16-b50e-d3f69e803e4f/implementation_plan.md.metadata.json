@@ -1,0 +1,6 @@
+{
+  "summary":  "Revisi rencana: tanpa file web/preview, hanya mempertahankan 6 produk GO4 Ecosystem sejajar di root ditambah app dan bindings, dengan fungsi aktif helloworld di go4-architecture (C99/Rust + binding semua platform).",
+  "updatedAt":  "2026-12-28T09:23:39.789063132Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

@@ -1,0 +1,8 @@
+[package]
+name = "go4-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+go4-architecture = { path = "../go4-architecture" }

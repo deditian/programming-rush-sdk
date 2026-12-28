@@ -1,0 +1,6 @@
+{
+  "name": "Programming Rush SDK",
+  "description": "5-package native multi-platform SDK (app, core, llm, cloud-go4, embeded) with C99 ABI, Auto-Priority Package Router, AI presets, example session auth, and one-click ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

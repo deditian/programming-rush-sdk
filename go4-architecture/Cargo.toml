@@ -1,0 +1,10 @@
+[package]
+name = "go4-architecture"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "GO4 Architecture — Umbrella, standards, governance (ADR-015) and initial helloworld base."
+
+[lib]
+name = "go4_architecture"
+crate-type = ["cdylib", "staticlib", "rlib"]

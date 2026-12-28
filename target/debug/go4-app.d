@@ -1,0 +1,1 @@
+D:\ai\go4\project\source-code\programming-rush-sdk\target\debug\go4-app.exe: D:\ai\go4\project\source-code\programming-rush-sdk\app\src\main.rs D:\ai\go4\project\source-code\programming-rush-sdk\go4-architecture\src\lib.rs
